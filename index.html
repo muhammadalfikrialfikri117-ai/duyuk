@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Website D'Ningrat Coffee Kandangan dengan tampilan estetik modern, menu interaktif, admin portal, reservasi, ulasan, lokasi, dan pemesanan WhatsApp dalam format HTML, CSS, dan JavaScript."
+    />
+    <title>D'Ningrat Coffee Kandangan - Estetik, Modern & Premium</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header" id="topHeader">
+        <div class="container header-inner">
+          <button class="brand" data-scroll="hero">
+            <div class="brand-icon" id="brandLogo">☕</div>
+            <div>
+              <div class="brand-title">D'NINGRAT</div>
+              <div class="brand-subtitle">COFFEE KANDANGAN</div>
+            </div>
+          </button>
+
+          <nav class="desktop-nav">
+            <button data-scroll="hero">Beranda</button>
+            <button data-scroll="about">Tentang</button>
+            <button data-scroll="quiz">Cari Kopi</button>
+            <button data-scroll="menu">Menu</button>
+            <button data-scroll="brewer">Seduh Virtual</button>
+            <button data-scroll="reservation">Reservasi</button>
+            <button data-scroll="reviews">Ulasan</button>
+            <button data-scroll="location">Lokasi</button>
+          </nav>
+
+          <div class="header-actions">
+            <button class="owner-btn" id="ownerBtn">Owner</button>
+            <button class="icon-btn" id="cartBtn">👜 <span id="cartCount">0</span></button>
+            <button class="reserve-btn" data-scroll="reservation">Reservasi Meja</button>
+            <button class="icon-btn" id="mobileMenuBtn">☰</button>
+          </div>
+        </div>
+
+        <div class="mobile-nav hidden" id="mobileNav">
+          <button data-scroll="hero">Beranda</button>
+          <button data-scroll="about">Tentang</button>
+          <button data-scroll="quiz">Cari Kopi</button>
+          <button data-scroll="menu">Menu</button>
+          <button data-scroll="brewer">Seduh Virtual</button>
+          <button data-scroll="reservation">Reservasi</button>
+          <button data-scroll="reviews">Ulasan</button>
+          <button data-scroll="location">Lokasi</button>
+        </div>
+      </header>
+
+      <main>
+        <section id="hero" class="hero-section">
+          <div class="hero-overlay"></div>
+          <img src="./public/images/hero.jpg" alt="D'Ningrat Coffee" class="hero-bg" id="heroBgImage" />
+          <div class="container hero-content">
+            <div class="hero-badge">⭐ 4.7 (162 Ulasan) • Rp 25k–50k • Kedai Kopi Premium</div>
+            <h1 id="heroTitleBlock">
+              <span id="heroTitleTopText" class="hero-title-top">Nikmati Cita Rasa</span> <br />
+              <span id="heroTitleMainText">Ningrat Selera Nusantara</span>
+            </h1>
+            <p id="heroDescriptionText">
+              Tempat nongkrong paling estetik di Kandangan, Hulu Sungai Selatan. Hadir dengan biji kopi pilihan nusantara,
+              suasana modern-vintage yang nyaman, ruang indoor ber-AC, dan area semi-outdoor sejuk.
+            </p>
+            <div class="hero-buttons">
+              <button class="primary-btn" data-scroll="menu">Jelajahi Menu Terkini</button>
+              <button class="secondary-btn" data-scroll="reservation">Reservasi Meja Estetik</button>
+            </div>
+            <div class="hero-features">
+              <div class="feature-card"><strong>Makan di Tempat</strong><span>Dine-in aesthetic</span></div>
+              <div class="feature-card"><strong>Bawa Pulang</strong><span>Takeaway higienis</span></div>
+              <div class="feature-card"><strong>Jl. Rahmah Bahran</strong><span>Kandangan Barat, HSS</span></div>
+              <div class="feature-card"><strong>Rating 4.7 / 5.0</strong><span>162+ Ulasan Google</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="content-section dark-section">
+          <div class="container">
+            <div class="section-heading center">
+              <span>Tentang Kami</span>
+              <h2>Cita Rasa Ningrat di Jantung Kota Kandangan</h2>
+            </div>
+            <div class="about-grid">
+              <div class="about-copy">
+                <p>
+                  Lahir dari kecintaan akan kopi nusantara dan keinginan menghadirkan ruang sosial yang estetik di Hulu Sungai Selatan,
+                  <strong> D'Ningrat Coffee Kandangan</strong> menjadi oase bagi para penikmat kopi sejati maupun pencari ketenangan produktif.
+                </p>
+                <p>
+                  Nama “Ningrat” mencerminkan standar pelayanan dan kualitas penyajian kami yang tinggi. Mulai dari pemilihan biji kopi,
+                  susu segar, hingga sirup racikan rumah yang khas dan premium.
+                </p>
+                <div class="stats-row">
+                  <div class="stat-card"><strong>4.7</strong><span>Rating Google</span></div>
+                  <div class="stat-card"><strong>162+</strong><span>Ulasan Pengunjung</span></div>
+                  <div class="stat-card"><strong>Rp25k+</strong><span>Mulai Dari</span></div>
+                </div>
+              </div>
+              <div class="about-visual card-glow">
+                <img src="./public/images/specialty_brew.jpg" alt="Specialty Brew" />
+                <div class="visual-caption">
+                  <span>Kualitas Tanpa Kompromi</span>
+                  <h3>Setiap Cangkir Adalah Karya Seni</h3>
+                  <p>Barista kami meracik espresso dan manual brew dengan presisi demi rasa terbaik di setiap kunjungan.</p>
+                </div>
+              </div>
+            </div>
+            <div class="facilities-grid" id="facilitiesGrid"></div>
+          </div>
+        </section>
+
+        <section id="quiz" class="content-section black-section">
+          <div class="container narrow">
+            <div class="section-heading center">
+              <span>Interactive Finder</span>
+              <h2>Cari Kopi Idealmu</h2>
+              <p>Bingung mau pesan apa? Jawab pertanyaan sederhana ini dan temukan racikan yang paling cocok.</p>
+            </div>
+            <div class="quiz-card" id="quizCard"></div>
+          </div>
+        </section>
+
+        <section id="menu" class="content-section darker-section">
+          <div class="container">
+            <div class="section-header-row">
+              <div class="section-heading">
+                <span>Menu Terkini & Kustomisasi</span>
+                <h2>Cita Rasa Ningrat Pilihan Anda</h2>
+              </div>
+              <div class="menu-tools">
+                <input id="menuSearch" type="text" placeholder="Cari kopi, mocktail, cemilan..." />
+                <button class="green-btn hidden" id="addMenuBtn">+ Menu</button>
+              </div>
+            </div>
+            <div class="category-tabs" id="categoryTabs"></div>
+            <div class="menu-grid" id="menuGrid"></div>
+          </div>
+        </section>
+
+        <section id="brewer" class="content-section dark-gradient">
+          <div class="container">
+            <div class="section-heading center">
+              <span>Virtual Barista Lab</span>
+              <h2>Simulasi Seduh Mandiri</h2>
+              <p>Uji insting baristamu secara virtual dan lihat hasil ekstraksi kopi idealmu.</p>
+            </div>
+            <div class="brewer-grid">
+              <div class="brewer-controls card" id="brewerControls"></div>
+              <div class="brewer-result card" id="brewerResult"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="reservation" class="content-section black-section">
+          <div class="container">
+            <div class="section-heading center">
+              <span>Online Booking System</span>
+              <h2>Reservasi Meja Estetik</h2>
+            </div>
+            <div class="reservation-grid">
+              <div class="card" id="reservationForm"></div>
+              <div class="card" id="reservationMap"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="reviews" class="content-section dark-section">
+          <div class="container">
+            <div class="section-heading center">
+              <span>Customer Feedback</span>
+              <h2>Ulasan Pengunjung Setia</h2>
+            </div>
+            <div class="reviews-grid">
+              <div id="reviewFormWrap"></div>
+              <div id="reviewsList"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="location" class="content-section black-section">
+          <div class="container">
+            <div class="section-heading center">
+              <span>Find Us</span>
+              <h2>Lokasi & Jam Operasional</h2>
+            </div>
+            <div class="location-grid">
+              <div id="locationInfo"></div>
+              <div id="locationMap"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div>
+            <div class="brand small-brand">
+              <div class="brand-icon">☕</div>
+              <div>
+                <div class="brand-title">D'NINGRAT</div>
+                <div class="brand-subtitle">COFFEE KANDANGAN</div>
+              </div>
+            </div>
+            <p>
+              Oase nongkrong paling estetik dan modern di Kandangan, Hulu Sungai Selatan.
+            </p>
+          </div>
+          <div id="footerLinks"></div>
+          <div>
+            <h4>Fasilitas Unggulan</h4>
+            <ul>
+              <li>WiFi 100 Mbps</li>
+              <li>Indoor AC</li>
+              <li>Glasshouse Garden</li>
+              <li>Musholla</li>
+              <li>Parkir Luas</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Metode Pembayaran</h4>
+            <div class="payment-tags">
+              <span>QRIS</span><span>TUNAI</span><span>OVO</span><span>SHOPEEPAY</span>
+            </div>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p>© 2026 D'Ningrat Coffee Kandangan. All rights reserved.</p>
+          <p>Didesain Estetik & Terkini untuk Banua • Kandangan, Kalimantan Selatan</p>
+        </div>
+      </footer>
+    </div>
+
+    <div id="modalRoot"></div>
+    <div id="toastRoot" class="toast-wrap"></div>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
